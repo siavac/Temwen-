@@ -10,155 +10,180 @@
 
 <style>
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-  background:#ececec;
-  padding:10px;
+background:#ececec;
+padding:10px;
 }
 
 /* CONTAINER */
 .container{
-  max-width:900px;
-  margin:auto;
-  background:#fff;
-  padding:15px;
-  border-radius:10px;
-  box-shadow:0 0 10px rgba(0,0,0,.2);
+max-width:900px;
+margin:auto;
+background:#fff;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
 }
 
 /* HEADER */
 .header{
-  text-align:center;
-  margin-bottom:20px;
+text-align:center;
+margin-bottom:20px;
 }
 
 .header img{
-  width:90px;
-  height:90px;
-  object-fit:contain;
+width:100px;
+height:100px;
+object-fit:contain;
 }
 
 .header h1{
-  font-size:24px;
-  color:#003366;
-  margin-top:10px;
+font-size:26px;
+color:#003366;
+margin-top:10px;
 }
 
 .header h2{
-  font-size:15px;
-  margin-top:5px;
-  color:#444;
+font-size:16px;
+margin-top:5px;
+color:#444;
 }
 
 /* SECTION TITLE */
 .section-title{
-  background:#003366;
-  color:#fff;
-  padding:8px;
-  margin-top:20px;
-  margin-bottom:10px;
-  font-size:16px;
-  border-radius:4px;
+background:#003366;
+color:#fff;
+padding:8px;
+margin-top:20px;
+margin-bottom:10px;
+font-size:16px;
+border-radius:5px;
 }
 
 /* ROW RESPONSIVE */
 .row{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-bottom:10px;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-bottom:10px;
 }
 
 .col{
-  flex:1;
-  min-width:100%;
+flex:1;
+min-width:100%;
 }
 
-/* LABEL + INPUT */
+/* INPUTS */
 label{
-  font-weight:bold;
-  display:block;
-  margin-bottom:5px;
-  font-size:14px;
+font-weight:bold;
+display:block;
+margin-bottom:5px;
+font-size:14px;
 }
 
-input, textarea{
-  width:100%;
-  padding:10px;
-  border:1px solid #999;
-  border-radius:6px;
-  font-size:14px;
-  outline:none;
+input,textarea{
+width:100%;
+padding:10px;
+border:1px solid #999;
+border-radius:6px;
+font-size:14px;
 }
 
 textarea{
-  min-height:80px;
-  resize:vertical;
+height:80px;
+resize:vertical;
 }
 
 /* QUESTION */
 .question{
-  margin-bottom:15px;
+margin-bottom:15px;
 }
 
 /* BUTTON */
 button{
-  width:100%;
-  margin-top:20px;
-  background:#003366;
-  color:white;
-  padding:12px;
-  border:none;
-  border-radius:6px;
-  font-size:16px;
-  cursor:pointer;
+width:100%;
+margin-top:20px;
+background:#003366;
+color:white;
+padding:12px;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
 }
 
 button:hover{
-  background:#0050a5;
+background:#0050a5;
 }
 
 /* SIGNATURE */
 .signature{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  margin-top:40px;
-  gap:20px;
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+margin-top:50px;
+gap:20px;
 }
 
 .signature div{
-  width:45%;
-  text-align:center;
-  min-width:200px;
+width:100%;
+text-align:center;
 }
 
 .line{
-  border-top:1px solid #000;
-  margin-top:50px;
+border-top:1px solid #000;
+margin-top:50px;
 }
 
-/* MOBILE */
+/* TABLET / PC */
 @media (min-width:768px){
-  .col{
-    min-width:48%;
-  }
 
-  button{
-    width:auto;
-    padding:12px 25px;
-  }
+.container{
+padding:25px;
 }
 
+.header img{
+width:120px;
+height:120px;
+}
+
+.header h1{
+font-size:28px;
+}
+
+.header h2{
+font-size:18px;
+}
+
+.section-title{
+font-size:18px;
+}
+
+.col{
+min-width:48%;
+}
+
+.signature div{
+width:40%;
+}
+
+button{
+width:auto;
+padding:12px 25px;
+}
+}
+
+/* PRINT */
 @media print{
-  button{
-    display:none;
-  }
+button{
+display:none;
+}
 }
 </style>
 
@@ -168,122 +193,187 @@ button:hover{
 
 <div class="container" id="pdf">
 
-  <div class="header">
-    <img src="https://i.ibb.co/zTz2rrh8/sketch-1782265870898.jpg">
-    <h1>SIAVAC</h1>
-    <h2>Service Intelligence AntiVol AntiCrime</h2>
-    <h2>FÒM DEKLARASYON TEMWEN</h2>
-  </div>
+<div class="header">
 
-  <div class="section-title">ENFÒMASYON SOU DOSYE A</div>
+<img src="https://i.ibb.co/zTz2rrh8/sketch-1782265870898.jpg">
 
-  <div class="row">
-    <div class="col">
-      <label>Nimewo Dosye</label>
-      <input type="text">
-    </div>
+<h1>SIAVAC</h1>
 
-    <div class="col">
-      <label>Dat</label>
-      <input type="date">
-    </div>
-  </div>
+<h2>Service Intelligence AntiVol AntiCrime</h2>
 
-  <div class="row">
-    <div class="col">
-      <label>Kote Ensidan</label>
-      <input type="text">
-    </div>
+<h2>FÒM DEKLARASYON TEMWEN</h2>
 
-    <div class="col">
-      <label>Kalite Ankèt</label>
-      <input type="text">
-    </div>
-  </div>
+</div>
 
-  <div class="section-title">ENFÒMASYON SOU TEMWEN</div>
+<div class="section-title">ENFÒMASYON SOU DOSYE A</div>
 
-  <div class="row">
-    <div class="col">
-      <label>Non Konplè</label>
-      <input type="text">
-    </div>
+<div class="row">
+<div class="col">
+<label>Nimewo Dosye</label>
+<input type="text">
+</div>
 
-    <div class="col">
-      <label>Telefòn</label>
-      <input type="text">
-    </div>
-  </div>
+<div class="col">
+<label>Dat</label>
+<input type="date">
+</div>
+</div>
 
-  <div class="row">
-    <div class="col">
-      <label>Adrès</label>
-      <input type="text">
-    </div>
+<div class="row">
+<div class="col">
+<label>Kote Ensidan</label>
+<input type="text">
+</div>
 
-    <div class="col">
-      <label>Okipasyon</label>
-      <input type="text">
-    </div>
-  </div>
+<div class="col">
+<label>Kalite Ankèt</label>
+<input type="text">
+</div>
+</div>
 
-  <div class="section-title">DEKLARASYON TEMWEN</div>
+<div class="section-title">ENFÒMASYON SOU TEMWEN</div>
 
-  <div class="question">
-    <label>1. Ki sa ou te wè oswa tande?</label>
-    <textarea></textarea>
-  </div>
+<div class="row">
+<div class="col">
+<label>Non Konplè</label>
+<input type="text">
+</div>
 
-  <div class="question">
-    <label>2. Kilè evènman an te rive?</label>
-    <textarea></textarea>
-  </div>
+<div class="col">
+<label>Telefòn</label>
+<input type="text">
+</div>
+</div>
 
-  <div class="question">
-    <label>3. Ki kote evènman an te rive?</label>
-    <textarea></textarea>
-  </div>
+<div class="row">
+<div class="col">
+<label>Adrès</label>
+<input type="text">
+</div>
 
-  <div class="question">
-    <label>15. Lòt enfòmasyon</label>
-    <textarea style="min-height:140px;"></textarea>
-  </div>
+<div class="col">
+<label>Okipasyon</label>
+<input type="text">
+</div>
+</div>
 
-  <div class="section-title">DEKLARASYON OFISYÈL</div>
+<div class="section-title">DEKLARASYON TEMWEN</div>
 
-  <p style="font-size:14px;line-height:24px;text-align:justify;">
-    Mwen deklare tout enfòmasyon mwen bay nan dokiman sa a se verite selon sa mwen konnen.
-  </p>
+<div class="question">
+<label>1. Ki sa ou te wè oswa tande?</label>
+<textarea></textarea>
+</div>
 
-  <div class="signature">
-    <div>
-      <div class="line"></div>
-      Temwen
-    </div>
+<div class="question">
+<label>2. Kilè evènman an te rive? (Dat ak Lè)</label>
+<textarea></textarea>
+</div>
 
-    <div>
-      <div class="line"></div>
-      Ajan SIAVAC
-    </div>
-  </div>
+<div class="question">
+<label>3. Ki kote evènman an te rive?</label>
+<textarea></textarea>
+</div>
 
-  <button onclick="downloadPDF()">📄 Telechaje PDF</button>
+<div class="question">
+<label>4. Poukisa ou te sou plas la?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>5. Kijan evènman an te kòmanse?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>6. Ki moun ki te prezan?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>7. Èske ou konnen idantite moun ki enplike yo? Si wi, bay detay.</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>8. Kisa chak moun te fè pandan evènman an?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>9. Èske ou tande nenpòt konvèsasyon? Ekri sa ou sonje.</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>10. Konbyen tan evènman an te dire?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>11. Èske te gen machin, zam oswa lòt objè ki te itilize?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>12. Èske gen lòt temwen? Bay non ak kontak si ou konnen yo.</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>13. Èske ou gen foto, videyo oswa odyo ki gen rapò ak evènman an?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>14. Èske ou deja bay deklarasyon sa a bay yon lòt otorite?</label>
+<textarea></textarea>
+</div>
+
+<div class="question">
+<label>15. Lòt enfòmasyon ou panse ki enpòtan pou ankèt la.</label>
+<textarea style="height:160px;"></textarea>
+</div>
+
+<div class="section-title">DEKLARASYON OFISYÈL</div>
+
+<p style="font-size:15px;line-height:28px;text-align:justify;">
+Mwen deklare tout enfòmasyon mwen bay nan dokiman sa a se verite selon sa mwen konnen ak sa mwen sonje. Mwen fè deklarasyon sa a san okenn fòs, menas oswa presyon.
+</p>
+
+<div class="signature">
+
+<div>
+<div class="line"></div>
+Temwen
+</div>
+
+<div>
+<div class="line"></div>
+Ajan Ankèt SIAVAC
+</div>
+
+</div>
+
+<div style="text-align:center;">
+<button onclick="downloadPDF()">📄 Telechaje Deklarasyon an an PDF</button>
+</div>
 
 </div>
 
 <script>
 function downloadPDF(){
-  var element = document.getElementById("pdf");
 
-  var opt = {
-    margin:0.3,
-    filename:'SIAVAC_Declaration_Temwen.pdf',
-    image:{type:'jpeg', quality:1},
-    html2canvas:{scale:2, useCORS:true},
-    jsPDF:{unit:'in', format:'a4', orientation:'portrait'}
-  };
+var element = document.getElementById("pdf");
 
-  html2pdf().set(opt).from(element).save();
+var opt = {
+margin:0.4,
+filename:'SIAVAC_Declaration_Temwen.pdf',
+image:{type:'jpeg',quality:1},
+html2canvas:{scale:2,useCORS:true},
+jsPDF:{unit:'in',format:'a4',orientation:'portrait'}
+};
+
+html2pdf().set(opt).from(element).save();
 }
 </script>
 
